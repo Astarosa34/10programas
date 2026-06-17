@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Libre Recomendado</title>
+    <style>
+        :root {
+            --color-1: #A3B18A;
+            --color-2: #DAD7CD;
+            --color-3: #588157;
+            --color-4: #3A5A40;
+            --color-5: #344E41;
+        }
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            background-color: var(--color-2); 
+            color: var(--color-5);
+            margin: 0; 
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 { color: var(--color-5); margin-bottom: 30px; }
+        table { 
+            width: 95%; 
+            max-width: 1000px; 
+            border-collapse: collapse; 
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        th { background-color: var(--color-4); color: white; padding: 15px; text-align: left; }
+        td { padding: 15px; border-bottom: 1px solid var(--color-1); }
+        img { 
+            width: 50px; 
+            height: 50px; 
+            object-fit: contain; 
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+        img:hover { transform: scale(1.1); }
+        a { color: var(--color-3); text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+        .desc { font-size: 0.9em; color: #444; }
+    </style>
+</head>
+<body>
+
+    <h1>10 PROGRAMAS</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Logo</th>
+                <th>Programa</th>
+                <th>Descripción</th>
+                <th>Sitio Web</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><a href="https://www.libreoffice.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/LibreOffice_logo.svg/960px-LibreOffice_logo.svg.png" alt="LibreOffice"></a></td>
+                <td><strong>LibreOffice</strong></td>
+                <td class="desc">Suite de oficina completa con procesador de textos, hojas de cálculo y presentaciones.</td>
+                <td><a href="https://www.libreoffice.org/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.videolan.org/vlc/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/VLC_Icon.svg" alt="VLC"></a></td>
+                <td><strong>VLC Media Player</strong></td>
+                <td class="desc">Reproductor multimedia universal capaz de abrir casi cualquier formato de audio y video.</td>
+                <td><a href="https://www.videolan.org/vlc/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.gimp.org/" target="_blank"><img src="https://tse1.mm.bing.net/th/id/OIP.7zvxMPPH-Y-P4EfxD98kUAHaHa?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="GIMP"></a></td>
+                <td><strong>GIMP</strong></td>
+                <td class="desc">Potente editor de imágenes profesional, ideal para retoque fotográfico y diseño gráfico.</td>
+                <td><a href="https://www.gimp.org/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.mozilla.org/es-ES/firefox/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg" alt="Firefox"></a></td>
+                <td><strong>Firefox</strong></td>
+                <td class="desc">Navegador web enfocado en la privacidad, la velocidad y la personalización del usuario.</td>
+                <td><a href="https://www.mozilla.org/es-ES/firefox/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.audacityteam.org/" target="_blank"><img src="https://tse1.mm.bing.net/th/id/OIP.HI15kCiP9fDISXUC2tgHqgHaHa?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audacity"></a></td>
+                <td><strong>Audacity</strong></td>
+                <td class="desc">Editor de audio multipista fácil de usar para grabar y editar sonidos profesionalmente.</td>
+                <td><a href="https://www.audacityteam.org/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://inkscape.org/" target="_blank"><img src="https://images.seeklogo.com/logo-png/24/1/inkscape-logo-png_seeklogo-246387.png" alt="Inkscape"></a></td>
+                <td><strong>Inkscape</strong></td>
+                <td class="desc">Software de edición de gráficos vectoriales (SVG) de alta calidad para ilustraciones y diseño.</td>
+                <td><a href="https://inkscape.org/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://obsproject.com/" target="_blank"><img src="https://tse2.mm.bing.net/th/id/OIP.BoWvS9acpvovNAdlVQm5wQHaHa?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="OBS"></a></td>
+                <td><strong>OBS Studio</strong></td>
+                <td class="desc">El estándar para grabación de video y transmisión en vivo (streaming) de alto rendimiento.</td>
+                <td><a href="https://obsproject.com/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.blender.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg" alt="Blender"></a></td>
+                <td><strong>Blender</strong></td>
+                <td class="desc">Suite de creación 3D completa que soporta modelado, animación, renderizado y edición de video.</td>
+                <td><a href="https://www.blender.org/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.7-zip.org/" target="_blank"><img src="https://cdn.neowin.com/news/images/uploaded/2014/12/7zip_story.jpg" alt="7-Zip"></a></td>
+                <td><strong>7-Zip</strong></td>
+                <td class="desc">Herramienta de compresión de archivos con un ratio de compresión muy alto y formato propio (.7z).</td>
+                <td><a href="https://www.7-zip.org/" target="_blank">Visitar</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.thunderbird.net/" target="_blank"><img src="https://cdn.mos.cms.futurecdn.net/RhdRtdFPoh4WFAH5nMLbam.jpg" alt="Thunderbird"></a></td>
+                <td><strong>Thunderbird</strong></td>
+                <td class="desc">Cliente de correo electrónico, calendario y chat con cifrado y gestión de cuentas múltiples.</td>
+                <td><a href="https://www.thunderbird.net/" target="_blank">Visitar</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
